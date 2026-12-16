@@ -1,0 +1,8 @@
+{
+  "concept_id": 13,
+  "concept_name": "Full Tuning vs. Adapters",
+  "disagreements": [],
+  "evidence": [],
+  "notes": "Implementation only. Describe proposed tests and design choices. No external findings.",
+  "scope": "implementation"
+}

@@ -1,0 +1,25 @@
+flowchart LR
+  b1["DataLoader"]
+  b2["ModelFactory"]
+  b3["Trainer"]
+  b4["Evaluator"]
+  b5["ResultAggregator"]
+  b1 -->|1. Load data and prepare model| b2
+  b2 -->|2. Create model and start training| b3
+  b3 -->|3. Train model and evaluate| b4
+  b4 -->|4. Evaluate and aggregate results| b5
+
+flowchart TB
+  subgraph happy [Happy path]
+    h_b1["DataLoader"]
+    h_b2["ModelFactory"]
+    h_b3["Trainer"]
+    h_b4["Evaluator"]
+    h_b5["ResultAggregator"]
+    h_b1 --> h_b2
+    h_b2 --> h_b3
+    h_b3 --> h_b4
+    h_b4 --> h_b5
+  end
+  fail["Failure / abstain"]
+  h_b5 -.-> fail
